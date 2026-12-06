@@ -19,6 +19,9 @@ git clone https://github.com/demon820308/Moss-Layout-Studio.git
 ```
 No extra `pip` dependencies are required beyond standard ComfyUI (`torch`, `numpy`, `Pillow`).
 
+### Built-in Workflow Template
+After installation and restarting ComfyUI, open **Workflow → Browse Templates → Extensions → Moss-Layout-Studio** to load `MOSS-Image：工作台版式控制生图` directly.
+
 ## Features
 
 * **All-in-One Dual-Column UI**: Replaces separate `CreateBoundingBoxes` + `MOSSImageLayoutPrompt` + `PreviewAny` nodes with one clean workspace.
@@ -46,6 +49,9 @@ No extra `pip` dependencies are required beyond standard ComfyUI (`torch`, `nump
    * 支持 **`Shift + 点击` 多选**：整组拖动、多框对齐（左/水平居中/右/顶/垂直居中/底）与 3 框以上等距分布。
    * **一键纯文本切换**：关闭「启用布局框」即可保留框数据并直接输出纯文本提示词，无需拔线。
 4. **可读清单 | JSON 源码双视图**：底部可折叠抽屉支持查看清晰的分条清单，或切换到 JSON 源码一键复制 / 粘贴已有 MOSS-Image JSON 反向还原到画布。
+
+### 内置工作流模板
+安装并重启 ComfyUI 后，在左上角 **工作流 → 浏览模板（Browse Templates）→ 扩展（Extensions）→ Moss-Layout-Studio** 中即可一键加载自带的 `MOSS-Image：工作台版式控制生图` 示例工作流。
 
 ### 上游格式说明
 本插件为独立编写的前端交互与布局编译工程插件（MIT 协议），输出遵循 [OpenMOSS/MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) 与 ComfyUI 官方 `MOSSImageLayoutPrompt` 所使用的 `abs_centralized`、`yxyx` 中心原点像素坐标 JSON 格式。
